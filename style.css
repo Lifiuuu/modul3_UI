@@ -1,8 +1,49 @@
+/* ======= STIKER BINTANG BACKGROUND ======= */
+.sticker {
+    position: fixed;
+    z-index: -1;
+    opacity: 1;
+    width: 60px;
+    height: auto;
+    pointer-events: none;
+    transition: all 0.3s ease;
+}
+
+.sticker-1 {
+    top: 8%;
+    left: 6%;
+    transform: rotate(-10deg) scale(0.95);
+}
+.sticker-2 {
+    top: 12%;
+    right: 10%;
+    transform: rotate(15deg) scale(0.85);
+}
+.sticker-3 {
+    bottom: 10%;
+    left: 12%;
+    transform: rotate(8deg) scale(0.8);
+}
+.sticker-4 {
+    bottom: 14%;
+    right: 5%;
+    transform: rotate(-18deg) scale(0.9);
+}
+.sticker-5 {
+    top: 45%;
+    left: 15%;
+    transform: rotate(25deg) scale(0.7);
+}
+.sticker-6 {
+    top: 30%;
+    right: 20%;
+    transform: rotate(-5deg) scale(0.6);
+}
 /* Styling Global & Desktop */
 body {
-    background-color: #fafafa; /* Putih tulang yang bersih */
+    background-color: #71a7ca;
     color: #333333;
-    font-family: 'Helvetica Neue', Arial, sans-serif; /* Clean, modern font */
+    font-family: 'Helvetica Neue', Arial, sans-serif;
     margin: 0;
     padding: 0;
     display: flex;
@@ -17,7 +58,7 @@ body {
     max-width: 600px;
     padding: 40px;
     border-radius: 12px;
-    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05); /* Bayangan sangat lembut */
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05); 
     box-sizing: border-box;
 }
 
@@ -89,11 +130,11 @@ button:hover {
 #ticketArea {
     margin-top: 35px;
     background-color: #ffffff;
-    border: 2px dashed #111; /* Memberikan efek potongan tiket fisik */
+    border: 2px dashed #111;
     border-radius: 12px;
     position: relative;
     overflow: hidden;
-    padding: 0; /* Padding diatur di elemen dalamnya */
+    padding: 0; 
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
 }
 
@@ -170,4 +211,5 @@ button:hover {
         padding: 10px;
         font-size: 0.9rem;
     }
+
 }

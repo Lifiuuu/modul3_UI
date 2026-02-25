@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
         // Membuat ID Booking acak (contoh: LUM-8492)
         const randomId = Math.floor(Math.random() * 9000) + 1000;
-        const bookingId = `LUM-${randomId}`;
+        const bookingId = `KOC-${randomId}`;
 
         // Mengambil tanggal hari ini
         const today = new Date().toLocaleDateString('id-ID');
@@ -21,7 +21,7 @@ document.addEventListener('DOMContentLoaded', function() {
         // Menyisipkan HTML ke dalam elemen ticketArea
         ticketArea.innerHTML = `
             <div class="ticket-header">
-                <h3>STUDIO PASS</h3>
+                <h3>KOCAK STUDIO PASS</h3>
                 <span class="ticket-id">${bookingId}</span>
             </div>
             <div class="ticket-body">
