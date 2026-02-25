@@ -1,0 +1,173 @@
+/* Styling Global & Desktop */
+body {
+    background-color: #fafafa; /* Putih tulang yang bersih */
+    color: #333333;
+    font-family: 'Helvetica Neue', Arial, sans-serif; /* Clean, modern font */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.booking-container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 600px;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05); /* Bayangan sangat lembut */
+    box-sizing: border-box;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+h1 {
+    font-weight: 300;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    color: #111;
+}
+
+header p {
+    color: #888;
+    font-size: 0.9rem;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 8px;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #555;
+}
+
+input, select {
+    padding: 12px 15px;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background-color: #fafafa;
+    transition: border-color 0.3s ease;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #111;
+}
+
+button {
+    background-color: #111;
+    color: #fff;
+    padding: 15px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #444;
+}
+
+/* Styling untuk Tiket Booking (Realistis & Eksklusif) */
+#ticketArea {
+    margin-top: 35px;
+    background-color: #ffffff;
+    border: 2px dashed #111; /* Memberikan efek potongan tiket fisik */
+    border-radius: 12px;
+    position: relative;
+    overflow: hidden;
+    padding: 0; /* Padding diatur di elemen dalamnya */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.ticket-header {
+    background-color: #111;
+    color: #ffffff;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ticket-header h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    font-weight: 400;
+}
+
+.ticket-id {
+    font-family: monospace;
+    font-size: 1.1rem;
+    color: #888;
+}
+
+.ticket-body {
+    padding: 25px 20px;
+    background-color: #fafafa;
+}
+
+.ticket-body p {
+    margin: 10px 0;
+    font-size: 0.95rem;
+    border-bottom: 1px solid #eaeaea;
+    padding-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.ticket-body p strong {
+    color: #555;
+    font-weight: 600;
+}
+
+.ticket-footer {
+    background-color: #f4f4f4;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.85rem;
+    color: #666;
+    border-top: 2px dashed #ccc;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+
+.hidden {
+    display: none;
+}
+
+/* Media Query untuk Mobile Screens (Syarat Modul) */
+@media screen and (max-width: 600px) {
+    .booking-container {
+        padding: 25px;
+        margin: 20px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    }
+    
+    h1 {
+        font-size: 1.5rem;
+    }
+    
+    input, select, button {
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+}

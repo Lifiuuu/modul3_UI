@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumière Creative Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="booking-container">
+        <header>
+            <h1>Lumière Studio</h1>
+            <p>Book your exclusive photography session.</p>
+        </header>
+
+        <section class="form-section">
+            <form id="bookingForm">
+                <div class="input-group">
+                    <label for="clientName">Nama Lengkap:</label>
+                    <input type="text" id="clientName" placeholder="Masukkan nama kamu..." required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="sessionType">Jenis Sesi Foto:</label>
+                    <select id="sessionType" required>
+                        <option value="Pas Foto 3x4 (HD Quality)">Pas Foto 3x4 (HD Quality)</option>
+                        <option value="Casual / Natural Posture">Casual / Natural Posture</option>
+                        <option value="Creative Editorial">Creative Editorial</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="lightingPref">Preferensi Pencahayaan:</label>
+                    <select id="lightingPref" required>
+                        <option value="Front & Evenly Distributed">Front & Evenly Distributed</option>
+                        <option value="Dramatic Shadows">Dramatic Shadows</option>
+                        <option value="Natural Window Light">Natural Window Light</option>
+                    </select>
+                </div>
+
+                <button type="submit">Konfirmasi Booking</button>
+            </form>
+        </section>
+
+        <section id="ticketArea" class="hidden">
+            </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
